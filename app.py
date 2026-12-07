@@ -376,4 +376,12 @@ else:
     st.markdown("### Developer")
     st.write("MD JAHID")
 
-st.markdown('<div class="footer">Customer Lifetime Value Analysis • RFM Customer Segmentation • MD JAHID</div>', unsafe_allow_html=True)
+st.markdown(
+    '''
+    <div class="footer">
+        Customer Lifetime Value Analysis • RFM Customer Segmentation • MD JAHID<br>
+        <a href="https://github.com/MdJahid10080/customer-life-time-value-analysis" target="_blank" rel="noopener noreferrer" style="color:#267a73;font-weight:700;text-decoration:none;">💻 View Project Repository on GitHub ↗</a>
+    </div>
+    ''',
+    unsafe_allow_html=True,
+)
